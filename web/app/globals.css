@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f8faf8;
+}
+
+body {
+  margin: 0;
+  color: #18211f;
+  background: #f8faf8;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  outline-color: #2f6f73;
+}
+
+.panel {
+  border: 1px solid #dbe6e1;
+  background: #ffffff;
+  border-radius: 8px;
+}
+

@@ -1,0 +1,86 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+out/
+web/.next/
+web/out/
+
+# Python
+*.pyc
+__pycache__/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android / iOS
+**/build/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/android/.gradle/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Misc
+coverage/
+dist/
+*.log
+logs/
+runtime/
+data/
+storage/
+backend/storage/
+backend/lifeflow.db
+backend/storage/keys/
+.firebase/
+
+# Temporary files
+*.tmp
+*.swp
+
+# GitHub Actions artifact cache
+.github/cache/
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.db*
+*.sqlite*
+*.log
+*.pyc
+__pycache__/
+.venv*/
+venv/
+node_modules/
+build/
+dist/
+target/
+.next/
+.dart_tool/
+local.properties
+google-services.json
+extension.config.json

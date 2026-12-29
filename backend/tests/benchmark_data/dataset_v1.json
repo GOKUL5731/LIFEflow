@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "Evidence-grounded obligation tracking benchmark dataset"
+  },
+  "scenarios": [
+    {
+      "id": "scenario_001",
+      "type": "BILL",
+      "obligation": {
+        "title": "Electricity Bill",
+        "deadline": "2026-08-28",
+        "requirements": [{"title": "Payment Receipt"}]
+      },
+      "candidate_evidence": [
+        {
+          "type": "RECEIPT",
+          "metadata": {"amount": 2140, "merchant": "XYZ Electricity", "date": "2026-08-26"},
+          "expected_match_score": 0.95,
+          "expected_status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "scenario_002",
+      "type": "WEAK_EVIDENCE",
+      "obligation": {
+        "title": "Rent Payment",
+        "deadline": "2026-09-01",
+        "requirements": [{"title": "Bank Transfer Screenshot"}]
+      },
+      "candidate_evidence": [
+        {
+          "type": "IMAGE",
+          "metadata": {"amount": null, "merchant": null, "date": "2026-08-30"},
+          "expected_match_score": 0.61,
+          "expected_status": "UNCERTAIN"
+        }
+      ]
+    }
+  ]
+}
